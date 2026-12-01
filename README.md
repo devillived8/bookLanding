@@ -1,73 +1,57 @@
-# React + TypeScript + Vite
+# Одностраничный лендинг для книги - "Тень цербера".
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Проект создан для презентации книги, знакомства читателей с её атмосферой, персонажами и автором, а также предоставления информации о местах приобретения. Дополнительная цель проекта — продемонстрировать мои навыки frontend-разработки, работы с современными инструментами и создания адаптивных пользовательских интерфейсов.
 
-Currently, two official plugins are available:
+## Стек технологий: 
+### Основной стек -
+1. ``` React ```
+2. ``` Typescript ```
+3. ``` Tailwind ```
+4. ``` Swiper ```
+5. ``` React H5 Audio Player ```
+6. ``` React Image and Background Fade ```
+### Инструменты разработки -
+1. ``` Vite ```
+2. ``` Eslint ```
+3. ``` Prettier ```
+4. ``` TypeScript ESLint ```
+5. ``` Prettier Tailwind CSS Plugin ```
+6. ``` SVGR ```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Функциональность
+- Адаптивная вёрстка с использованием mobile-first подхода, для разных расширений экрана
+- Якорная навигация по секциям лендинга
+- Слайдеры для разных секций в мобильной версии сайта
+- Рабочий аудиоплеер
 
-## React Compiler
+## Технические решения
+- Для реализации слайдеров в мобильной версии - была выбрана библиотека swiper, т.к она достаточно лёгкая в использовании и в целом популярная
+- Была задача реализовать аудиоплеер для добавления пары песен, по тематике сайта и чтобы не изобретать велосипед, была выбрана библиотека с уже написанным ui, в котором просто были переопределенны цвета, в стилистику сайта
+- Детальные изображения на сайте, были конвертированны в формат webp, для уменьшения скорости загрузки сайта, а так же изображениям ниже первого экрана были добавлены атрибуты ``` load="lazy" ```, что-бы при первом посещении сайт не грузил все файлы разом
+- Для того, чтобы изображения при прогрузке в случае медленного интернета не появлялись прыжком, была добавлена библиотека - ``` React Image and Background Fade ```, которая позволяет настроить эффект после загрузки
+- Для удобства многие вещи были вынесены в отдельные компоненты: Title, Button, а так же элементы в секциях. Для удобства и едиственного источника правды
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Запуск проекта
+- ``` npm i ```
+- ``` npm run dev ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Доступные команды
+- ``` npm run dev ``` — запуск локального сервера.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- ``` npm run build ``` — проверка типов и сборка проекта.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+- ``` npm run preview ``` — просмотр production-сборки.
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+- ``` npm run lint ``` — проверка ESLint.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x';
-import reactDom from 'eslint-plugin-react-dom';
+- ``` npm run format ``` — форматирование файлов.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+- ``` npm run format:check ``` — проверка форматирования.
+
+## Главная страница сайта
+![Скриншот сайта](/public/readme-img/landing-screenshot.png)
+
+## Демо сайта
+[Открыть демо лендинга - «Тень Цербера».](https://book-lending-alpha.vercel.app/)

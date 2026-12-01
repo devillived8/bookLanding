@@ -51,7 +51,7 @@ const ReelsSlider = ({ items, children, breakpoints = defaultBreakpoints }: IRee
         <SwiperSlide key={item.id} className="pb-10">
           <div className="bg-bg-surface flex h-full flex-col items-center gap-4 rounded-md p-4">
             <iframe
-              className="aspect-[363/714] w-full max-w-[363px] rounded-md border-0"
+              className="aspect-363/714 w-full max-w-90.75 rounded-md border-0"
               src={item.src}
               allow="encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;"
               loading="lazy"

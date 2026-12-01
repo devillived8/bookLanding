@@ -27,29 +27,29 @@ const AboutAuthor = () => {
           <div className="self-end">
             <ul className="flex justify-center gap-2">
               <li>
-                <a href="" target="_blank" rel="noopener noreferrer">
+                <a href="" target="_blank" rel="noopener noreferrer" className='focus-visible'>
                   <VkIcon
                     className="hover:text-accent-red h-10 w-14 transition-colors delay-100 duration-300"
                     title="Вк автора"
-                    aria-label="Логотип вк"
+                    aria-hidden="true"
                   />
                 </a>
               </li>
               <li>
-                <a href="" target="_blank" rel="noopener noreferrer">
+                <a href="" target="_blank" rel="noopener noreferrer" className=''>
                   <TgIcon
                     className="hover:text-accent-red h-10 w-14 transition-colors delay-100 duration-300"
                     title="Тг автора"
-                    aria-label="Логотип тг"
+                    aria-hidden="true"
                   />
                 </a>
               </li>
               <li>
-                <a href="" target="_blank" rel="noopener noreferrer">
+                <a href="" target="_blank" rel="noopener noreferrer" className='focus-visible'>
                   <GroupIcon
                     className="hover:text-accent-red h-10 w-14 transition-colors delay-100 duration-300"
                     title="Канал автора в телеграмме"
-                    aria-label="Логотип группы тг"
+                    aria-hidden="true"
                   />
                 </a>
               </li>

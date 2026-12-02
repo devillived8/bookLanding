@@ -1,57 +1,60 @@
-# Одностраничный лендинг для книги - "Тень цербера".
+# Одностраничный лендинг для книги - "Тень цербера"
 
-## Проект создан для презентации книги, знакомства читателей с её атмосферой, персонажами и автором, а также предоставления информации о местах приобретения. Дополнительная цель проекта — продемонстрировать мои навыки frontend-разработки, работы с современными инструментами и создания адаптивных пользовательских интерфейсов.
+## О проекте
 
-## Стек технологий: 
-### Основной стек -
-1. ``` React ```
-2. ``` Typescript ```
-3. ``` Tailwind ```
-4. ``` Swiper ```
-5. ``` React H5 Audio Player ```
-6. ``` React Image and Background Fade ```
-### Инструменты разработки -
-1. ``` Vite ```
-2. ``` Eslint ```
-3. ``` Prettier ```
-4. ``` TypeScript ESLint ```
-5. ``` Prettier Tailwind CSS Plugin ```
-6. ``` SVGR ```
+Проект создан для презентации книги, знакомства читателей с её атмосферой, персонажами и автором, а также для информации о местах приобретения. Дополнительная цель — продемонстрировать навыки frontend-разработки, работы с современными инструментами и создания адаптивных интерфейсов.
 
-## Функциональность
-- Адаптивная вёрстка с использованием mobile-first подхода, для разных расширений экрана
-- Якорная навигация по секциям лендинга
-- Слайдеры для разных секций в мобильной версии сайта
-- Рабочий аудиоплеер
+## Стек технологий
+
+### Основной стек
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Swiper](https://img.shields.io/badge/Swiper-6332F6?style=for-the-badge&logo=swiper&logoColor=white)
+![React H5 Audio Player](https://img.shields.io/badge/React_H5_Audio_Player-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![React Image Fade](https://img.shields.io/badge/React_Image_Fade-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+
+### Инструменты разработки
+
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+![TypeScript ESLint](https://img.shields.io/badge/TypeScript_ESLint-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Prettier Tailwind](https://img.shields.io/badge/Prettier_Tailwind-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+![SVGR](https://img.shields.io/badge/SVGR-FFB13B?style=for-the-badge&logo=svgr&logoColor=black)
 
 ## Технические решения
-- Для реализации слайдеров в мобильной версии - была выбрана библиотека swiper, т.к она достаточно лёгкая в использовании и в целом популярная
-- Была задача реализовать аудиоплеер для добавления пары песен, по тематике сайта и чтобы не изобретать велосипед, была выбрана библиотека с уже написанным ui, в котором просто были переопределенны цвета, в стилистику сайта
-- Детальные изображения на сайте, были конвертированны в формат webp, для уменьшения скорости загрузки сайта, а так же изображениям ниже первого экрана были добавлены атрибуты ``` load="lazy" ```, что-бы при первом посещении сайт не грузил все файлы разом
-- Для того, чтобы изображения при прогрузке в случае медленного интернета не появлялись прыжком, была добавлена библиотека - ``` React Image and Background Fade ```, которая позволяет настроить эффект после загрузки
-- Для удобства многие вещи были вынесены в отдельные компоненты: Title, Button, а так же элементы в секциях. Для удобства и едиственного источника правды
 
-
+- Для слайдеров в мобильной версии выбрана библиотека **Swiper** — она лёгкая в использовании и популярная.
+- Для аудиоплеера выбрана библиотека с готовым UI, в которой цвета переопределены под стилистику сайта.
+- Детальные изображения конвертированы в **WebP** для ускорения загрузки; изображениям ниже первого экрана добавлен атрибут `loading="lazy"`, чтобы при первом посещении сайт не грузил все файлы разом.
+- Чтобы изображения при медленном интернете не появлялись прыжком, добавлена библиотека **react-image-and-background-image-fade** — она настраивает эффект после загрузки.
+- Многие элементы вынесены в отдельные компоненты (Title, Button и элементы секций) — для удобства и единого источника правды.
 
 ## Запуск проекта
-- ``` npm i ```
-- ``` npm run dev ```
+
+```bash
+npm install
+npm run dev
 
 ## Доступные команды
-- ``` npm run dev ``` — запуск локального сервера.
+ npm run dev — запуск локального сервера.
 
-- ``` npm run build ``` — проверка типов и сборка проекта.
+ npm run build — проверка типов и сборка проекта.
 
-- ``` npm run preview ``` — просмотр production-сборки.
+ npm run preview — просмотр production-сборки.
 
-- ``` npm run lint ``` — проверка ESLint.
+ npm run lint  — проверка ESLint.
 
-- ``` npm run format ``` — форматирование файлов.
+ npm run format  — форматирование файлов.
 
-- ``` npm run format:check ``` — проверка форматирования.
+ npm run format:check  — проверка форматирования.
+```
 
-## Главная страница сайта
+## Скриншот главной страницы
 ![Скриншот сайта](/public/readme-img/landing-screenshot.png)
+
 
 ## Демо сайта
 [Открыть демо лендинга - «Тень Цербера».](https://book-lending-alpha.vercel.app/)
+

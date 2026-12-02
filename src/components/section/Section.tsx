@@ -1,7 +1,7 @@
 import Title from '../title/Title';
 
 interface ISectionProps extends React.ComponentProps<'section'> {
-  titleText: string;
+  titleText?: string;
 }
 
 const Section = ({ children, titleText, className, ...props }: ISectionProps) => {
@@ -11,9 +11,11 @@ const Section = ({ children, titleText, className, ...props }: ISectionProps) =>
       {...props}
     >
       <div>
-        <Title level={2} className="pb-8 text-center">
-          {titleText}
-        </Title>
+        {titleText && (
+          <Title level={2} className="pb-8 text-center">
+            {titleText}
+          </Title>
+        )}
       </div>
       {children}
     </section>

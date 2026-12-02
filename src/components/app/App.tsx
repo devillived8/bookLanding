@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react';
-import Header from '../layout/Header';
-import Hero from '../hero/Hero';
-import MobileMenu from '../layout/MobileMenu';
+import Header from '../../layout/Header/Header';
+import Hero from '../../sections/Hero/Hero';
+import MobileMenu from '../../layout/MobileMenu/MobileMenu';
 import Overlay from '../overlay/Overlay';
-import InfoSection from '../layout/InfoSection';
-import AboutBookSection from '../layout/AboutBookSection';
-import Characters from '../layout/Characters';
-import WhereFind from '../layout/WhereFind';
-import Atmosphera from '../layout/Atmosphera';
-import AboutAuthor from '../layout/AboutAuthor';
-import Footer from '../layout/Footer';
+import InfoSection from '../../sections/InfoSection/InfoSection';
+import AboutBookSection from '../../sections/AboutBook/AboutBookSection';
+import Characters from '../../sections/Characters/Characters';
+import WhereFind from '../../sections/WhereFind/WhereFind';
+import Atmosphera from '../../sections/Atmosphera/Atmosphera';
+import AboutAuthor from '../../sections/AboutAuthor/AboutAuthor';
+import Footer from '../../layout/Footer/Footer';
 import Preloader from '../preloader/Preloader';
 
 const App = () => {

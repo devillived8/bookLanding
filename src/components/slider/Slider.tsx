@@ -4,6 +4,7 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 import Title from '../title/Title';
+import Text from '../text/Text';
 import { type ReactNode } from 'react';
 import ImageApp from '../imageApp/ImageApp';
 
@@ -52,10 +53,10 @@ const Slider = ({ sliderItems, children }: ISliderProps) => {
               height="auto"
               className="max-h-120 w-full"
             ></ImageApp>
-            <Title level={3} className="p-4 pb-0 text-center">
+            <Title level={3} className="p-4 pb-0 mb-4 text-center">
               {item.title}
             </Title>
-            <p className="p-4 hyphens-auto">{item.text}</p>
+            <Text className="pr-4 pl-4 pb-4">{item.text}</Text>
             {children?.(item)}
           </div>
         </SwiperSlide>
